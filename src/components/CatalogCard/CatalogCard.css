@@ -1,0 +1,77 @@
+.catalog-card-container{
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    background-color: #334155;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 20px;
+     
+}
+
+.catalog-card-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.catalog-card-image{
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.catalog-card-title{
+    width: 30%;
+    font-size: 24px;
+    font-weight: bold;
+    color:#CBD5E1;
+    padding:0;
+    margin:0;
+    flex:1;
+    text-decoration: none; 
+}
+
+.catalog-card-container{
+    object-fit: cover;
+    height: 700px;
+    width: 100%;
+    gap:0px;
+}
+
+.catalog-card-button-container {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    margin-top: auto;
+}
+
+.catalog-card-button{
+    background-color: #334155;
+    border:none;
+    width: 50px;
+    height: 50px;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.35s ease-in-out;
+    padding:0;
+    margin:0;
+    flex-shrink: 0;
+    background-image: url("../../assets/forward-btn.png");
+    background-size: 30px 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.catalog-card-button:hover {
+    transform: translateX(10px);
+    background-image: url("../../assets/forward-btn-hover.png");
+}
+
+.catalog-card-button-img{
+    width: 30px;
+    height: 30px;
+}
+

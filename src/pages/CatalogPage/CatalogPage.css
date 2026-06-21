@@ -1,0 +1,13 @@
+.product-grid{
+    background-color: #1E293B;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 24px 60px 60px 60px;
+    gap: 100px; 
+}
+
+.catalog-title{
+    text-align: center;
+    color:#CBD5E1;
+    padding: 20px;
+}

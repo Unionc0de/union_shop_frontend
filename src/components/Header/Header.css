@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+}
+
+.header_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height:90px;
+    background-color: #0052D9;
+    margin: 0 auto;
+}
+
+.header_logo{
+    display: block;
+    width: 260px;
+    height: 90px;
+}
+
+.header-navigation{
+    display: flex;
+    gap: 100px;
+    align-items: center;    
+    justify-content: center; 
+    flex: 1;                 
+    margin: 0 20px;      
+}
+
+.header_nav-link{
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    color:#CBD5E1;
+    font-weight: 400;
+    font-size: 22px;
+    white-space: nowrap; 
+    transition: all 0.4s ease;
+}
+
+.header_nav-link:hover{
+    color:#334155;
+    transform: translateY(-3px);
+}
+
+.header_nav-link--active{
+    color:#334155;
+}
+
+.login-button{
+    font-family: 'Montserrat', sans-serif;
+    width: 170px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 300;
+    color: #CBD5E1;
+    background-color:#334155;
+    border: none;
+    border-radius:10px;
+    transition: all 0.4s;
+    margin: 10px;
+}
+
+.login-button:hover{
+    transform: translateY(-3px);
+    background-color: #1E293B;
+    color:#CBD5E1;
+}
+
+.user-email{
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    color:#CBD5E1;
+    font-weight: 400;
+    font-size: 18px;
+    white-space: nowrap; 
+    margin-right: 10px;
+    transition: all 0.4s ease;
+}
+
+.logout-button{
+    font-family: 'Montserrat', sans-serif;
+    width: 50px;
+    height: 50px;
+    color: #CBD5E1;
+    background-color:#334155;
+    border: none;
+    border-radius:10px;
+    transition: all 0.4s;
+    margin: 10px;
+    background-image: url("../../assets/logout-btn.png");
+    background-size: 30px 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logout-button:hover{
+    transform: translateY(-3px);
+    background-color: #1E293B;
+    color:#CBD5E1;
+}
+
+.cart-button {
+    font-family: 'Montserrat', sans-serif;
+    width: 50px;
+    height: 50px;
+    color: #CBD5E1;
+    background-color: #334155;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.4s;
+    margin: 10px;
+    background-image: url("../../assets/cart-btn.png");
+    background-size: 50px 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;  
+    cursor: pointer;     
+}
+
+.cart-button:hover {
+    transform: translateY(-3px);
+    background-color: #1E293B;
+    color: #CBD5E1;
+}
+
+.cart-count {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: #EF4444;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    padding: 2px 6px;
+    border-radius: 50%;
+    min-width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 1.4;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+    animation: pop 0.3s ease;
+}
+
+.cart-button-link {
+    text-decoration: none;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.5); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.login-container{
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,40 @@
+.footer-navigation{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height:120px;
+    background-color: #0052D9;
+}
+.footer_nav-link{
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    color:#CBD5E1;
+    font-weight: 400;
+    font-size: 22px;
+    transition: all 0.4s ease;
+}
+
+.footer_nav-link:hover{
+    color:#334155;
+    transform: translateY(-3px);
+}
+
+.footer_nav-link--active{
+    color:#334155;
+}
+
+.footer-image{
+    display: block;
+    width: 300px;
+    height: 120px;
+}
+
+.footer-links {
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    gap: 100px; 
+}
